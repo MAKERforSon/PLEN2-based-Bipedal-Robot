@@ -18,4 +18,5 @@ https://plen.jp/playground/wiki/tutorials/plen2/head?utm_source=chatgpt.com
   
 ### JROBOT Github
 中国有志版　9gサーボパーツが設計されている  
+F3Dファイルなし｜サーボホーンに合わせた形状になっている  
 https://github.com/liqin123/jrobot
